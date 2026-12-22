@@ -52,13 +52,11 @@
         <commons-lang3.version>3.22.0</commons-lang3.version>
         <jackson-bom.version>2.23.1</jackson-bom.version>
         <jedis.version>3.10.0</jedis.version>
-        <kafka.version>3.2.3</kafka.version>
         <logback.version>1.2.13</logback.version>
         <lombok.version>1.18.48</lombok.version>
         <mysql.version>8.4.0</mysql.version>
         <netty.version>4.1.142.Final</netty.version>
         <spring-framework.version>5.3.39</spring-framework.version>
-        <spring-kafka.version>2.9.13</spring-kafka.version>
 
         <guava.version>33.8.0-jre</guava.version>
         <aviator.version>5.4.4</aviator.version>
